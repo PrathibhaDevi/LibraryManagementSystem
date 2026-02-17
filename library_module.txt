@@ -1,1 +1,2 @@
 Initial module design details
+Adding database scheme details and error handling logic
